@@ -1,0 +1,45 @@
+{
+  "rules": [
+    { "vehicleCategory": "MOTORBIKE", "violationType": "SPEEDING", "severityLevel": 1, "decreeMinFine": 400000, "decreeMaxFine": 600000, "baseDayUnits": 1.0, "pointDeduction": 0 },
+    { "vehicleCategory": "MOTORBIKE", "violationType": "SPEEDING", "severityLevel": 2, "decreeMinFine": 800000, "decreeMaxFine": 1000000, "baseDayUnits": 2.0, "pointDeduction": 0 },
+    { "vehicleCategory": "MOTORBIKE", "violationType": "SPEEDING", "severityLevel": 3, "decreeMinFine": 6000000, "decreeMaxFine": 8000000, "baseDayUnits": 5.0, "pointDeduction": 4 },
+    { "vehicleCategory": "CAR", "violationType": "SPEEDING", "severityLevel": 1, "decreeMinFine": 800000, "decreeMaxFine": 1000000, "baseDayUnits": 1.5, "pointDeduction": 0 },
+    { "vehicleCategory": "CAR", "violationType": "SPEEDING", "severityLevel": 2, "decreeMinFine": 4000000, "decreeMaxFine": 6000000, "baseDayUnits": 3.0, "pointDeduction": 2 },
+    { "vehicleCategory": "CAR", "violationType": "SPEEDING", "severityLevel": 3, "decreeMinFine": 6000000, "decreeMaxFine": 8000000, "baseDayUnits": 6.0, "pointDeduction": 4 },
+    { "vehicleCategory": "CAR", "violationType": "SPEEDING", "severityLevel": 4, "decreeMinFine": 12000000, "decreeMaxFine": 14000000, "baseDayUnits": 8.0, "pointDeduction": 6 },
+    { "vehicleCategory": "TRUCK", "violationType": "SPEEDING", "severityLevel": 1, "decreeMinFine": 800000, "decreeMaxFine": 1000000, "baseDayUnits": 1.5, "pointDeduction": 0 },
+    { "vehicleCategory": "TRUCK", "violationType": "SPEEDING", "severityLevel": 2, "decreeMinFine": 4000000, "decreeMaxFine": 6000000, "baseDayUnits": 3.0, "pointDeduction": 2 },
+    { "vehicleCategory": "TRUCK", "violationType": "SPEEDING", "severityLevel": 3, "decreeMinFine": 6000000, "decreeMaxFine": 8000000, "baseDayUnits": 6.0, "pointDeduction": 4 },
+    { "vehicleCategory": "TRUCK", "violationType": "SPEEDING", "severityLevel": 4, "decreeMinFine": 12000000, "decreeMaxFine": 14000000, "baseDayUnits": 8.0, "pointDeduction": 6 },
+
+    { "vehicleCategory": "MOTORBIKE", "violationType": "RED_LIGHT", "severityLevel": 1, "decreeMinFine": 4000000, "decreeMaxFine": 6000000, "baseDayUnits": 6.0, "pointDeduction": 4 },
+    { "vehicleCategory": "CAR", "violationType": "RED_LIGHT", "severityLevel": 1, "decreeMinFine": 18000000, "decreeMaxFine": 20000000, "baseDayUnits": 9.0, "pointDeduction": 4 },
+    { "vehicleCategory": "TRUCK", "violationType": "RED_LIGHT", "severityLevel": 1, "decreeMinFine": 18000000, "decreeMaxFine": 20000000, "baseDayUnits": 9.0, "pointDeduction": 4 },
+
+    { "vehicleCategory": "MOTORBIKE", "violationType": "WRONG_LANE", "severityLevel": 1, "decreeMinFine": 600000, "decreeMaxFine": 800000, "baseDayUnits": 3.0, "pointDeduction": 0 },
+    { "vehicleCategory": "CAR", "violationType": "WRONG_LANE", "severityLevel": 1, "decreeMinFine": 4000000, "decreeMaxFine": 6000000, "baseDayUnits": 4.0, "pointDeduction": 2 },
+    { "vehicleCategory": "TRUCK", "violationType": "WRONG_LANE", "severityLevel": 1, "decreeMinFine": 4000000, "decreeMaxFine": 6000000, "baseDayUnits": 4.0, "pointDeduction": 2 },
+
+    { "vehicleCategory": "MOTORBIKE", "violationType": "ILLEGAL_PARKING", "severityLevel": 1, "decreeMinFine": 400000, "decreeMaxFine": 600000, "baseDayUnits": 2.0, "pointDeduction": 0 },
+    { "vehicleCategory": "CAR", "violationType": "ILLEGAL_PARKING", "severityLevel": 1, "decreeMinFine": 800000, "decreeMaxFine": 1000000, "baseDayUnits": 2.0, "pointDeduction": 0 },
+    { "vehicleCategory": "TRUCK", "violationType": "ILLEGAL_PARKING", "severityLevel": 1, "decreeMinFine": 800000, "decreeMaxFine": 1000000, "baseDayUnits": 2.0, "pointDeduction": 0 },
+
+    { "vehicleCategory": "MOTORBIKE", "violationType": "ALCOHOL", "severityLevel": 1, "decreeMinFine": 2000000, "decreeMaxFine": 3000000, "baseDayUnits": 6.0, "pointDeduction": 4 },
+    { "vehicleCategory": "MOTORBIKE", "violationType": "ALCOHOL", "severityLevel": 2, "decreeMinFine": 6000000, "decreeMaxFine": 8000000, "baseDayUnits": 12.0, "pointDeduction": 10 },
+    { "vehicleCategory": "MOTORBIKE", "violationType": "ALCOHOL", "severityLevel": 3, "decreeMinFine": 8000000, "decreeMaxFine": 10000000, "baseDayUnits": 20.0, "pointDeduction": 10 },
+    { "vehicleCategory": "CAR", "violationType": "ALCOHOL", "severityLevel": 1, "decreeMinFine": 6000000, "decreeMaxFine": 8000000, "baseDayUnits": 10.0, "pointDeduction": 4 },
+    { "vehicleCategory": "CAR", "violationType": "ALCOHOL", "severityLevel": 2, "decreeMinFine": 18000000, "decreeMaxFine": 20000000, "baseDayUnits": 15.0, "pointDeduction": 10 },
+    { "vehicleCategory": "CAR", "violationType": "ALCOHOL", "severityLevel": 3, "decreeMinFine": 30000000, "decreeMaxFine": 40000000, "baseDayUnits": 20.0, "pointDeduction": 10 },
+    { "vehicleCategory": "TRUCK", "violationType": "ALCOHOL", "severityLevel": 1, "decreeMinFine": 6000000, "decreeMaxFine": 8000000, "baseDayUnits": 10.0, "pointDeduction": 4 },
+    { "vehicleCategory": "TRUCK", "violationType": "ALCOHOL", "severityLevel": 2, "decreeMinFine": 18000000, "decreeMaxFine": 20000000, "baseDayUnits": 15.0, "pointDeduction": 10 },
+    { "vehicleCategory": "TRUCK", "violationType": "ALCOHOL", "severityLevel": 3, "decreeMinFine": 30000000, "decreeMaxFine": 40000000, "baseDayUnits": 20.0, "pointDeduction": 10 },
+
+    { "vehicleCategory": "MOTORBIKE", "violationType": "NO_HELMET", "severityLevel": 1, "decreeMinFine": 400000, "decreeMaxFine": 600000, "baseDayUnits": 1.5, "pointDeduction": 0 },
+    { "vehicleCategory": "CAR", "violationType": "NO_HELMET", "severityLevel": 1, "decreeMinFine": 400000, "decreeMaxFine": 600000, "baseDayUnits": 1.5, "pointDeduction": 0 },
+    { "vehicleCategory": "TRUCK", "violationType": "NO_HELMET", "severityLevel": 1, "decreeMinFine": 400000, "decreeMaxFine": 600000, "baseDayUnits": 1.5, "pointDeduction": 0 },
+
+    { "vehicleCategory": "MOTORBIKE", "violationType": "NO_LICENSE", "severityLevel": 1, "decreeMinFine": 200000, "decreeMaxFine": 300000, "baseDayUnits": 1.0, "pointDeduction": 0 },
+    { "vehicleCategory": "CAR", "violationType": "NO_LICENSE", "severityLevel": 1, "decreeMinFine": 300000, "decreeMaxFine": 400000, "baseDayUnits": 1.0, "pointDeduction": 0 },
+    { "vehicleCategory": "TRUCK", "violationType": "NO_LICENSE", "severityLevel": 1, "decreeMinFine": 300000, "decreeMaxFine": 400000, "baseDayUnits": 1.0, "pointDeduction": 0 }
+  ]
+}
