@@ -1,0 +1,31 @@
+# Build output
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.user
+*.suo
+
+# Test results
+TestResults/
+*.trx
+coverage*.xml
+
+# NuGet
+packages/
+*.nupkg
+
+# Logs sinh ra khi chạy app (logs/violations.log, logs/system.log)
+logs/
+
+# Cấu hình cá nhân của công cụ, file tạm Word
+.claude/
+~$*
+
+# OS
+.DS_Store
+Thumbs.db
