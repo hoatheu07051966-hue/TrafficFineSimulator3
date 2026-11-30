@@ -1,7 +1,0 @@
-[
-  { "category": "MOTORBIKE", "licensePlate": "29A-01234", "ownerCccd": "000000000001", "engineCc": 110 },
-  { "category": "CAR", "licensePlate": "51A-23456", "ownerCccd": "000000000002", "seatCount": 5 },
-  { "category": "TRUCK", "licensePlate": "50H-34567", "ownerCccd": "000000000003", "maxLoadTon": 12 },
-  { "category": "MOTORBIKE", "licensePlate": "43A-45678", "ownerCccd": "000000000004", "engineCc": 125 },
-  { "category": "MOTORBIKE", "licensePlate": "59B-99999", "ownerCccd": "000000000005", "electric": true, "batteryKw": 2.5 }
-]
