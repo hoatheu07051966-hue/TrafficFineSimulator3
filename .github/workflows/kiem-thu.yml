@@ -1,0 +1,31 @@
+name: Build va kiem thu
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  kiem-thu:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Lay ma nguon
+        uses: actions/checkout@v4
+
+      - name: Cai .NET 8
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+
+      - name: Build
+        run: dotnet build TrafficFineSystem.sln --configuration Release
+
+      - name: Chay toan bo ca kiem thu
+        run: dotnet test tests/TrafficFine.Tests --configuration Release --no-build --logger "console;verbosity=normal"
+
+      - name: Chay demo ca 4 chien luoc
+        run: |
+          for s in decree168 income hybrid uk; do
+            echo "=== Demo $s ==="
+            dotnet run --project src/TrafficFine.App --configuration Release --no-build -- --demo $s
+          done
